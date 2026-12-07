@@ -1,5 +1,5 @@
-# CopticEnglishReader privacy policy
+# Shouri: old privacy page address
 
-Published with GitHub Pages at https://tsowmi03.github.io/copticenglishreader-privacy/
+`index.html` redirects to the Shouri privacy policy at https://shouri-app.vercel.app/privacy/ (source: `docs/store/site/` in the app repository).
 
-The source of truth is `docs/store/privacy-policy.html` in the app repository; copy it here as `index.html` when it changes.
+`shouri-flags.json` stays here because app builds up to 1.0.5 read their feature flags from this address. Keep it in step with `docs/store/site/shouri-flags.json` until those builds are gone.
